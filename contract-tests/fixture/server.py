@@ -18,6 +18,8 @@ import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse
 
+import utils.transport
+import utils.session
 ROLE = os.environ.get("FIXTURE_ROLE", "api")
 SPEC_PATH = os.environ.get(
     "FIXTURE_SPEC_PATH",
